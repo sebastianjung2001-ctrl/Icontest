@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 26.6//EN
+N:Jung;Sebastian ;;;
+FN:Sebastian  Jung
+ORG:iContest GmbH / Wizzgrid ;
+EMAIL;type=INTERNET;type=HOME;type=pref:sebastian.jung@wizzgrid.com
+TEL;type=CELL;type=VOICE;type=pref:00 49 (0) 157 52124441
+item1.URL;type=pref:https://wizzgrid.com/de
+item1.X-ABLabel:_$!<HomePage>!$_
+item2.IMPP;X-SERVICE-TYPE=Gmail;type=pref:x-apple:Test
+item2.X-ABLabel:Gmail
+END:VCARD
